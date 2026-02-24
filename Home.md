@@ -9,6 +9,10 @@ Tecnologias:
 
 ASP.NET Core
 
+Razor (View Engine)
+
+Bootstrap
+
 Entity Framework Core
 
 SQL Server

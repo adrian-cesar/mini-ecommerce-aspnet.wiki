@@ -29,6 +29,14 @@ Total
 
 -ItemVenda
 
-ProdutoId
 
-Quantidade
+
+-Usuario
+
+Id
+
+Email
+
+SenhaHash
+
+Role

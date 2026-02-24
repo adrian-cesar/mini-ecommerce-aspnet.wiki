@@ -29,7 +29,15 @@ Total
 
 -ItemVenda
 
+Id
 
+VendaId
+
+ProdutoId
+
+Quantidade
+
+PrecoUnitario
 
 -Usuario
 

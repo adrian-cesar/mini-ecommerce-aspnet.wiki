@@ -12,6 +12,8 @@ Repository → Acesso ao banco
 
 Model → Entidades do domínio
 
+View (Razor) → Interface com o usuário
+
 Benefícios:
 
 Organização do código
@@ -19,3 +21,5 @@ Organização do código
 Separação de responsabilidades
 
 Facilidade de manutenção
+
+A camada de apresentação será desenvolvida utilizando Razor integrado ao ASP.NET Core, com estilização através do Bootstrap.

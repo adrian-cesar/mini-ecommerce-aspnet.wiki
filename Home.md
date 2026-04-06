@@ -9,9 +9,9 @@ Tecnologias:
 
 ASP.NET Core
 
-Razor (View Engine)
+Next.js
 
-Bootstrap
+TypeScript
 
 Entity Framework Core
 

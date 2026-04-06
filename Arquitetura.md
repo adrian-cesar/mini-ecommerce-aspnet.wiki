@@ -12,7 +12,7 @@ Repository → Acesso ao banco
 
 Model → Entidades do domínio
 
-View (Razor) → Interface com o usuário
+View → Interface com o usuário
 
 Benefícios:
 
